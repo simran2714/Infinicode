@@ -1,0 +1,27 @@
+<svg width="92" height="92" viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_n_5_275)">
+<rect width="92" height="92" fill="url(#pattern0_5_275)"/>
+</g>
+<defs>
+<filter id="filter0_n_5_275" x="0" y="0" width="92" height="92" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" stitchTiles="stitch" numOctaves="3" result="noise" seed="6940" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="#FFFFFF" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_5_275">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<pattern id="pattern0_5_275" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_5_275" transform="scale(0.01)"/>
+</pattern>
+<image id="image0_5_275" width="100" height="100" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+</defs>
+</svg>
